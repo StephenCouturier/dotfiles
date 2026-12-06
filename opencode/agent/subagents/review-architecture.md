@@ -1,7 +1,7 @@
 ---
 description: Reviews architecture, performance, scalability, and identifies future risks
 mode: subagent
-model: anthropic/claude-fable-5-1
+model: anthropic/claude-fable-5-2
 temperature: 0.1
 tools:
   write: false

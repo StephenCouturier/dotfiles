@@ -47,7 +47,7 @@ sketchybar --add item new_space left                        \
                                 icon.align=center           \
                                 icon.padding_right=2        \
                                 icon=+                      \
-                                click_script='./scripts/new_space.sh'
+                                click_script="$CONFIG_DIR/scripts/new_space.sh"
 
 # consolidate space numbers and add a background
 sketchybar --add bracket spaces '/space\..*/' new_space                \
@@ -64,7 +64,7 @@ sketchybar --add item highlight_space left                      \
                                       background.color=$TEAL    \
                                       background.height=22      \
                                       background.corner_radius=11 \
-                                      script='./scripts/highlight_space.sh'
+                                      script="$CONFIG_DIR/scripts/highlight_space.sh"
 
 sketchybar --subscribe highlight_space space_change display_change
 
@@ -83,7 +83,7 @@ do
                               click_script="yabai -m space --focus $sid"
 done
 
-./scripts/highlight_space.sh
+"$CONFIG_DIR/scripts/highlight_space.sh"
 
 # update defaults
 sketchybar --default                                                \
@@ -109,7 +109,7 @@ sketchybar --add item title center                                  \
                             background.padding_left=0               \
                             icon.padding_left=0                     \
                             icon.padding_right=0                    \
-                            script='./scripts/title.sh'             \
+                            script="$CONFIG_DIR/scripts/title.sh"             \
                             background.border_color=0xFFD3CDC5      \
                             update_freq=1                           \
                             label.max_chars=54                      # \
@@ -127,7 +127,7 @@ sketchybar --add item time right                                    \
                            icon.color=$BLUE                       \
                            background.border_color=$BLUE          \
                            label="$(date '+%I:%M %p')"              \
-                           script='./scripts/time.sh'               \
+                           script="$CONFIG_DIR/scripts/time.sh"               \
                            update_freq=1
 
 # date
@@ -136,7 +136,7 @@ sketchybar --add item date right                                    \
                            icon.color=$GREEN                        \
                            background.border_color=$GREEN            \
                            label="$(date '+%a %b %d')"              \
-                           script='./scripts/date.sh'               \
+                           script="$CONFIG_DIR/scripts/date.sh"               \
                            update_freq=10
 
 # weather
@@ -145,7 +145,7 @@ sketchybar --add item weather right                                 \
                               icon.color=$ORANGE                    \
                               background.border_color=$ORANGE       \
                               label="--°F"                          \
-                              script='./scripts/weather.sh'         \
+                              script="$CONFIG_DIR/scripts/weather.sh"         \
                               update_freq=60
 
 # battery
@@ -154,7 +154,7 @@ sketchybar --add item battery right                                 \
                               icon.color=$RED                   \
                               background.border_color=$RED       \
                               label="--%"                           \
-                              script='./scripts/battery.sh'         \
+                              script="$CONFIG_DIR/scripts/battery.sh"         \
                               update_freq=20
 
 

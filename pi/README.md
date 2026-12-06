@@ -10,6 +10,7 @@ Symlinked into `~/.pi/agent/`:
 | `pi/skills/` | `~/.pi/agent/skills/` |
 | `pi/agents/` | `~/.pi/agent/agents/` |
 | `pi/workflows/` | `~/.pi/agent/workflows/` |
+| `pi/extensions/` | `~/.pi/agent/extensions/` |
 
 Setup:
 
@@ -21,13 +22,17 @@ ln -sfn ~/dotfiles/pi/prompts prompts
 ln -sfn ~/dotfiles/pi/skills skills
 ln -sfn ~/dotfiles/pi/agents agents
 ln -sfn ~/dotfiles/pi/workflows workflows
+ln -sfn ~/dotfiles/pi/extensions extensions
 ```
+
+Workflow extensions (`extensions/<name>/index.js`) register reusable functions
+with `pi-extensible-workflows`. Pi auto-discovers each `index.js`.
 
 Prompt templates (`/name`) were ported from the opencode primary agents; skills
 (model-invoked) from the opencode subagents.
 
 Subagents (`pi-subagents`) in `agents/`. `/review [scope]` runs
-`workflows/review.js`, which fans out `review-architecture` (claude-fable-5-1),
+`workflows/review.js`, which fans out `review-architecture` (claude-fable-5-2),
 `review-integration` (claude-opus-5-5), `review` (claude-opus-5-5) and
 `review-alternate` (gpt-6.1-sol) in parallel, then hands their reports to
 `review-lead` (claude-sonnet-5-5) to synthesize one report. No nested

@@ -1,7 +1,7 @@
 ---
 description: Plans and executes code refactoring safely
 mode: primary
-model: anthropic/claude-opus-4-5
+model: anthropic/claude-opus-5-5
 temperature: 0.0
 tools:
   write: true

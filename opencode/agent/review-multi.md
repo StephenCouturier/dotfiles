@@ -27,7 +27,7 @@ Launch ALL FOUR reviewers in parallel, in a single message with four task calls:
 
 | key | subagent | model | angle |
 | --- | --- | --- | --- |
-| architecture | @subagents/review-architecture | Claude Fable 5.1 | performance, scalability, future risk |
+| architecture | @subagents/review-architecture | Claude Fable 5.2 | performance, scalability, future risk |
 | integration | @subagents/review-integration | Claude Opus 5.5 | codebase consistency, duplication, integration |
 | quality | @subagents/review | Claude Opus 5.5 | code quality, correctness, security |
 | alternate | @subagents/review-alternate | GPT 6.1 Sol | subtle bugs, edge cases, failure modes |

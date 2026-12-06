@@ -1,7 +1,7 @@
 {
   "theme": "gruvbox-dark",
   "defaultProvider": "anthropic",
-  "defaultModel": "claude-opus-5",
+  "defaultModel": "claude-opus-5-5",
   "defaultThinkingLevel": "medium",
   "editorPaddingX": 1,
   "quietStartup": true,
@@ -10,12 +10,12 @@
   "warnings": {
     "anthropicExtraUsage": false
   },
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.8.0",
   "packages": [
     "npm:@ifi/oh-pi-themes",
-    "../../Projects/risk-management/nit",
-    "../../nit",
-    "npm:pi-subagents"
+    "../../dotfiles/nit",
+    "npm:pi-subagents",
+    "npm:pi-extensible-workflows"
   ],
   "tuiMode": "fullscreen",
   "extensionChangelogVersions": {
