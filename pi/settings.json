@@ -13,7 +13,7 @@
   "lastChangelogVersion": "1.8.0",
   "packages": [
     "npm:@ifi/oh-pi-themes",
-    "../../dotfiles/nit",
+    "../../nit",
     "npm:pi-subagents",
     "npm:pi-extensible-workflows"
   ],
