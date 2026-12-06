@@ -1,4 +1,4 @@
-import { registerWorkflowExtension } from "pi-extensible-workflows";
+import { registerWorkflowExtension } from "/Users/stephen/.pi/agent/npm/node_modules/pi-extensible-workflows/dist/src/index.js";
 
 export default function extension() {
   registerWorkflowExtension({
