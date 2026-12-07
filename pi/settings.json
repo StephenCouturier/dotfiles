@@ -21,5 +21,6 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-extensible-workflows\",\"scope\":\"user\"}": "6.4.0"
-  }
+  },
+  "deviceId": "7c33b38c-c44b-4012-ae95-666edf14442c"
 }
