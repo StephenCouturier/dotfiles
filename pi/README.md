@@ -27,7 +27,7 @@ Prompt templates (`/name`) were ported from the opencode primary agents; skills
 (model-invoked) from the opencode subagents.
 
 Subagents (`pi-subagents`) in `agents/`. `/review [scope]` runs
-`workflows/review.js`, which fans out `review-architecture` (claude-fable-5-1),
+`workflows/review.js`, which fans out `review-architecture` (claude-fable-5-2),
 `review-integration` (claude-opus-5-5), `review` (claude-opus-5-5) and
 `review-alternate` (gpt-6.1-sol) in parallel, then hands their reports to
 `review-lead` (claude-sonnet-5-5) to synthesize one report. No nested

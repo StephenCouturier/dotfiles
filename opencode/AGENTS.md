@@ -7,3 +7,5 @@
 - IMPORTANT: Never add comments to code unless I explicitly ask you to. Do not add inline comments, docstrings, or explanatory comments.
 - Never reexport during refactoring just move the code and update imports
 - Always write SQL in postgres syntax
+
+@RTK.md

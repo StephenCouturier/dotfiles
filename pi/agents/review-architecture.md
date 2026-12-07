@@ -2,7 +2,7 @@
 name: review-architecture
 description: Reviews architecture, performance, scalability, and identifies future risks
 tools: read, grep, find, ls, bash
-model: claude-fable-5-1
+model: claude-opus-5-5
 inheritSkills: false
 skills: review-architecture
 acceptanceRole: read-only

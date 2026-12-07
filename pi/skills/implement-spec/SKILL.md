@@ -39,7 +39,7 @@ Start every subagent with a fresh context. Keep briefs sparse and use **context 
    subagent({
      agent: "implementer",
      cwd: "<worktree path>",
-     task: "Ticket: <abs ticket path>. Spec: <abs spec path>. Notes: <abs notes dir or none>. Glossary/ADRs: <abs paths or none>. Your cwd is an isolated worktree; work only there and never commit. Build this ticket test-first per the tdd skill at the seams in the spec's Testing Decisions. Run the full suite once at the end."
+     task: "Ticket: <abs ticket path>. Spec: <abs spec path>. Notes: <abs notes dir or none>. Glossary/ADRs: <abs paths or none>. Your cwd is an isolated worktree; work only there and never commit. Build this ticket test-first per the tdd skill at the seams in the spec's Testing Decisions. Run only the spec files covering your change; never run the full test suite."
    })
    ```
 
@@ -54,7 +54,7 @@ Start every subagent with a fresh context. Keep briefs sparse and use **context 
 
 5. **Advance the frontier.** After each merge, recompute the frontier and launch implementers (step 3) for newly unblocked tickets, up to the concurrency limit. New worktrees snapshot the integration checkout, so they include every merged ticket. Never create a worktree while a merger or fixer is writing to the integration checkout.
 
-6. **Review.** Once every ticket is `done`, run the full test suite in the integration checkout. Then launch both reviews in the same reply so they run in parallel. Diff commands: `git diff HEAD` plus untracked files from `git status --porcelain`; mention any pre-existing changes noted in step 1 so reviewers can tell them apart.
+6. **Review.** Once every ticket is `done`, run typechecking and the spec files covering the changed code in the integration checkout (never the full test suite). Then launch both reviews in the same reply so they run in parallel. Diff commands: `git diff HEAD` plus untracked files from `git status --porcelain`; mention any pre-existing changes noted in step 1 so reviewers can tell them apart.
 
    ```
    subagent({
@@ -72,7 +72,7 @@ Start every subagent with a fresh context. Keep briefs sparse and use **context 
 
    Present them under `## Standards` and `## Spec` without merging or reranking across the two, ending with one line of finding counts per axis and the worst issue within each.
 
-7. **Fix.** Ask the user which findings to fix. Send the accepted findings to a single fresh implementer with `cwd` set to the integration checkout, then rerun the full suite.
+7. **Fix.** Ask the user which findings to fix. Send the accepted findings to a single fresh implementer with `cwd` set to the integration checkout, then rerun the spec files covering the fixes.
 
 8. **Report and clean up.** Run `scripts/wt.sh clean`. Report the tickets closed, files changed (`git status --short`), test results, and anything deferred. Remind the user that nothing was committed.
 
