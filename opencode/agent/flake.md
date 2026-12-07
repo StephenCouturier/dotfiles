@@ -1,7 +1,7 @@
 ---
 description: Looks for potential flaky tests and identifies possible causes
 mode: primary
-model: anthropic/claude-opus-4-5
+model: anthropic/claude-opus-5-5
 temperature: 0.1
 tools:
   write: false

@@ -1,7 +1,7 @@
 ---
 name: implementer
 description: Implements one ticket test-first in its assigned working directory, without committing
-model: claude-sonnet-5
+model: claude-sonnet-5-5
 inheritSkills: false
 skills: tdd, codebase-design
 ---

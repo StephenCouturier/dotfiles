@@ -2,7 +2,7 @@
 name: bug-scout
 description: Read-only triage of one bug ticket: locates the likely root cause and scores feasibility, effort, and human intervention needed
 tools: read, grep, find, ls, bash
-model: claude-sonnet-5
+model: claude-sonnet-5-5
 inheritSkills: false
 acceptanceRole: read-only
 ---

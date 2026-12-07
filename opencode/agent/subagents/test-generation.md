@@ -1,7 +1,7 @@
 ---
 description: Generates tests based on existing code and patterns
 mode: subagent 
-model: anthropic/claude-opus-4-5
+model: anthropic/claude-opus-5-5
 temperature: 0.2
 tools:
   write: true

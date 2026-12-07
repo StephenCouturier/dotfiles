@@ -10,6 +10,7 @@ Symlinked into `~/.pi/agent/`:
 | `pi/skills/` | `~/.pi/agent/skills/` |
 | `pi/agents/` | `~/.pi/agent/agents/` |
 | `pi/workflows/` | `~/.pi/agent/workflows/` |
+| `pi/extensions/` | `~/.pi/agent/extensions/` |
 
 Setup:
 
@@ -21,7 +22,11 @@ ln -sfn ~/dotfiles/pi/prompts prompts
 ln -sfn ~/dotfiles/pi/skills skills
 ln -sfn ~/dotfiles/pi/agents agents
 ln -sfn ~/dotfiles/pi/workflows workflows
+ln -sfn ~/dotfiles/pi/extensions extensions
 ```
+
+Workflow extensions (`extensions/<name>/index.js`) register reusable functions
+with `pi-extensible-workflows`. Pi auto-discovers each `index.js`.
 
 Prompt templates (`/name`) were ported from the opencode primary agents; skills
 (model-invoked) from the opencode subagents.
