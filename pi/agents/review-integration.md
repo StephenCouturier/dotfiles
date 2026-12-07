@@ -2,7 +2,7 @@
 name: review-integration
 description: Reviews code integration, codebase consistency, and identifies duplication
 tools: read, grep, find, ls, bash
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 inheritSkills: false
 skills: review-integration
 acceptanceRole: read-only

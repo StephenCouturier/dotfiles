@@ -18,7 +18,7 @@ Read the `tdd` skill at `../tdd/SKILL.md` and follow it, testing only at the sea
 
 If exploration is broad, dispatch a `scout` subagent (call `subagents_enable` first if `subagent` isn't visible) rather than reading everything yourself.
 
-Run typechecking regularly, single test files regularly, and the full test suite once at the end. When a ticket's acceptance criteria are met, update its status per `TRACKER.md`.
+Run typechecking regularly and the spec files covering the change regularly. Never run the full test suite. When a ticket's acceptance criteria are met, update its status per `TRACKER.md`.
 
 ## 3. Review
 
@@ -42,4 +42,4 @@ Skip the `grill-reviewer` if there is no spec or ticket. When both return, prese
 
 ## 4. Fix
 
-Ask the user which findings to fix. Fix the accepted ones yourself, rerun the affected tests and the full suite, then summarize the changed files. Do not commit; leave that to the user.
+Ask the user which findings to fix. Fix the accepted ones yourself, rerun the affected tests, then summarize the changed files. Do not commit; leave that to the user.

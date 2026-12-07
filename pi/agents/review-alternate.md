@@ -2,7 +2,7 @@
 name: review-alternate
 description: Reviews code for quality and best practices (alternate model perspective)
 tools: read, grep, find, ls, bash
-model: openai/gpt-6.1-sol
+model: openai/gpt-6.2-sol
 inheritSkills: false
 skills: review
 acceptanceRole: read-only
